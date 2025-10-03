@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ja">
+<haed>
+    <meta charset="UTF-8">
+    <title>ゲームブック</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .scene {
+            margin: 300px 0;
+        }
+
+        .scene h2 {
+            text-align: center;
+            margin: 50px 0;
+        }
+
+        .source {
+            text-align: right;
+        }
+    </style>
+</haed>
+
+<body>
+    <div class="containar">
+        <h1 class="my-5 text-center">篠栗Travelerゲームブック</h1>
+
+        <!--シーン-->
+        <div id="scene1" class="scene">
+            <h2>#1</h2>
+            <p>「最近暇だな～」</p>
+            <p>私、杉原奈々はどこにでもいる文系大学生だ。私はそこまで勉強ができないわけではないが、特別頭がいいというわけでもないので地元の近くにある大学に進学した。</p>
+            <p>学力も普通な私が普通に合格できる大学なのだからだろうか。合宿などがなく、さらに私がサークルに何も入っていないこともあり夏休みがとても暇なのである。</p>
+            <ul>
+                <li>物語を始める<a href="#scene2">#２</a> </li>
+            </ul>
+        </div>
+        
+        <!--シーン２-->
+        <div id="scene2" class="scene">
+            <h2>#２</h2>
+            <p>「何かすることないかな,,,」</p>
+            <p>夏休みが始まってからこの十数日間私はアパートの自室にこもってお菓子を食べながらテレビを見て過ごしている。もちろんこんな生活をしていていいわけではない。そんなことはわかっているのだが自分で何かやろうにもそもそもやることが何も思いつかない。</p>
+            <p>無心で食べるポテチで乾いた喉を潤そうと、サイダーを飲んでいた時だった。</p>
+            <p>「本日ぶらりするのは福岡県の博多から車で３０分ほどのところに位置する篠栗町！」</p>
+            <p>そんなナレーターの声がいつの間にか変わっていたテレビの番組で流れていた。妙に胸にざわつきを覚え、そのテレビ番組に集中した。その番組の中ではおじいちゃんおばあちゃん世代に人気なのだろう演歌歌手？的な人が町を散歩しながらご飯を食べたり、道端の人に話しかけているという内容だった。
+            <p>「,,,そうだ！」
+            <br>この胸騒ぎの原因が分かった。</p>
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+</body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- フッター -->
+<footer class="mt-5 bg-dark text-white text-center py-5">
+    <div class="py-5"></div>
+    <div class="py-5">篠栗Travelerゲームブック</div>
+    <div class="py-5"></div>
+</footer>
+
+<!-- スムーズスクロール -->
+<script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute("href"));
+            if (target) {
+                target.scrollIntoView({ behavior: "smooth" });
+            }
+        });
+    });
+</script>
+
+</html>
